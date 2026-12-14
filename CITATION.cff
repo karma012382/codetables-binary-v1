@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this data or the verification code, please cite it as below."
+title: "New bounds for binary linear codes over GF(2): data and exact verification"
+type: dataset
+version: "1.0.0"
+license: CC-BY-4.0
+authors:
+  - family-names: "Kim"
+    given-names: "KangSu"
+abstract: "Anonymized RREF generator matrices for 1587 new binary linear code lower bounds (204 mothers) and exact rational LP upper-bound certificates for 8554 improved binary bounds (including 14 linear-only two-branch certificates), totaling 10141 improved bounds over GF(2). Release version: v1.0. Independently verified by verify_all.py using Python's standard library."
+keywords:
+  - "coding theory"
+  - "binary linear codes"
+  - "bounds on minimum distance"
+  - "linear programming bound"
+  - "Delsarte bound"

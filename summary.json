@@ -1,0 +1,23 @@
+{
+ "both_sided_cells": 1438,
+ "cells_touched": 8703,
+ "contradictions": 0,
+ "even_lp_cells": 8549,
+ "field": "GF(2)",
+ "lower_cells": 1587,
+ "lower_upper_pairs_checked": 13575198,
+ "max_squeeze": 10,
+ "max_squeeze_cell": [
+  228,
+  69
+ ],
+ "mothers": 204,
+ "squeeze_total": 24418,
+ "status": "v1.0",
+ "tier_a": 1549,
+ "tier_b": 91,
+ "total_improved_bounds": 10141,
+ "two_branch_cells": 14,
+ "updates": 38,
+ "upper_cells": 8554
+}
