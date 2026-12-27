@@ -35,7 +35,9 @@ def sha(p):
 
 def all_files(root):
     out = []
-    for d, _, fs in os.walk(root):
+    for d, dirs, fs in os.walk(root):
+        if d == root and ".git" in dirs:
+            dirs.remove(".git")
         for f in fs:
             out.append(os.path.relpath(os.path.join(d, f), root).replace("\\", "/"))
     return sorted(out)
