@@ -8,7 +8,7 @@ This archive publishes **10141** improved minimum-distance bounds for binary lin
 
 | Component | Count | Details |
 |---|---:|---|
-| Explicit binary lower bounds | 1587 | 204 anonymized RREF mother matrices (1549 Tier A + 38 direct updates; 91 Tier B also catalogued) |
+| Explicit binary lower bounds | 1587 | 204 RREF generator matrices (1,549 new and 38 updated cells) |
 | Exact rational LP upper bounds | 8554 | 8549 even-weight Delsarte LP + 14 linear-only two-branch certificates |
 | **Total improved bounds** | **10141** | **0** contradictions across all 13575198 lower-upper pairs |
 
@@ -43,7 +43,7 @@ For these 14 binary cells, exact rational certificates split on whether the all-
 
     python verify_all.py
 
-The last line must read `BAD = 0`. It checks every SHA-256 checksum, every rational LP certificate, every anonymized RREF binary mother matrix and derived recipe, all 13575198 lower-upper dominance pairs, and both quick checks in about 10 to 15 seconds.
+The last line must read `BAD = 0`. It checks every SHA-256 checksum, every rational LP certificate, every RREF generator matrix and derived recipe, all 13575198 lower-upper dominance pairs, and both quick checks in about 10 to 15 seconds.
 
 ## Quick checks
 
@@ -68,7 +68,7 @@ Magma, in a web browser: open the free Magma Online Calculator at https://magma-
 ## Archive layout
 
 - `lower_bounds/`: `binary_tier_a.tsv`, `binary_tier_b.tsv`, `binary_update.tsv`
-- `magma/`: `verify_binary_mothers.m` (204 anonymized RREF mother matrices and 1,549 derived recipes)
+- `magma/`: `verify_binary_mothers.m` (204 RREF generator matrices and 1,549 derived recipes)
 - `lp/`: `certificates/binary_even.jsonl.gz`, `certificates/linear_branch.jsonl.gz`, `final_bounds.tsv`, `STATUS.json`, `verify_all_lp_bounds.py`
 - `quickcheck/`: `lp_quickcheck.py` (6 representative exact binary LP certificates) and `magma_online_binary.m` (4 representative mothers)
 - `summary.json`: machine-readable summary counts
