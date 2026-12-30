@@ -78,3 +78,5 @@ Magma, in a web browser: open the free Magma Online Calculator at https://magma-
 ## Citation and license
 
 See `CITATION.cff` (version `1.0.0`, author `KangSu Kim`). Data: CC BY 4.0. Verification code: MIT License (see `LICENSE`).
+
+If you build on these results, please cite this release and let us know: https://thebenchmarque.com/karma-research#krForm
